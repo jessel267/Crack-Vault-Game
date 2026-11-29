@@ -16,7 +16,7 @@ game_intro = """NICHOLAS SAGE WELCOMES YOU TO
 AGENT SHADOW,
 
 Your covert mission is to crack the code on the Vault of Secrets!
-* Three-digit number
+* Four-digit number
 * Between 1000 and 9999
 
 You will be given clues along the way!
