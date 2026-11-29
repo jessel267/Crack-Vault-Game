@@ -6,5 +6,5 @@ In this game, the player guesses the 4-digit number and gets clues until a corre
 ---
 
 ## Videos
-- [Code Demo](https://www.youtube.com/watch?v=...)
-- [Code Walkthrough](https://www.youtube.com/watch?v=...)
+- [Code Demo](https://youtu.be/SYJGhvuseQg)
+- [Code Walkthrough](https://youtu.be/b_Gwi2U0ZQc)
