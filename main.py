@@ -111,7 +111,7 @@ while not game_over:
             # Check if player's run out of available coins
             if coins == 0:
 
-                # Lose message (no more coins / 20 inccorect guesses)
+                # Lose message (no more coins / 20 incorrect guesses)
                 print()
                 print("The secret code was " + str(vault_code))
                 print()
